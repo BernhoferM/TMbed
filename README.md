@@ -64,6 +64,7 @@ Regarding reproducibility in PyTorch, we also recommend their [notes on randomne
 python >= "3.9"
 h5py >= "3.2.1"
 numpy >= "1.20.3"
+protobuf >= "3.20.0"
 sentencepiece >= "0.1.96"
 torch >= "1.10.2"
 tqdm >= "4.62.3"

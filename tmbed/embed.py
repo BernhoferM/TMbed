@@ -83,9 +83,9 @@ class T5Encoder:
         sequences = [s.upper().translate(self.aa_map) for s in sequences]
 
         tokens = [' '.join(list(s)) for s in sequences]
-        tokens = self.tokenizer.batch_encode_plus(tokens,
-                                                  padding='longest',
-                                                  add_special_tokens=True)
+        tokens = self.tokenizer(tokens,
+                                padding='longest',
+                                add_special_tokens=True)
 
         device = self.encoder_model.device
         input_ids = torch.tensor(tokens['input_ids'], device=device)
