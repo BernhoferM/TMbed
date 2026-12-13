@@ -7,6 +7,7 @@ COPY . /opt/tmbed
 
 RUN pip install --no-cache-dir numpy==2.0.2 \
  && pip install --no-cache-dir h5py==3.13.0 \
+ && pip install --no-cache-dir protobuf==6.33.0 \
  && pip install --no-cache-dir sentencepiece==0.2.0 \
  && pip install --no-cache-dir tqdm==4.67.1 \
  && pip install --no-cache-dir transformers==4.51.3 \
